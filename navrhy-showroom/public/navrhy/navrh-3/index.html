@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Studio Ukázka — Svatební a portrétní fotografie</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. Header -->
+    <header class="site-header">
+      <div class="site-header__inner">
+        <nav class="header-nav" aria-label="Levá navigace">
+          <a href="#uvod">Úvod</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#o-nas">O nás</a>
+        </nav>
+
+        <a href="#top" class="brand">Studio Ukázka</a>
+
+        <nav class="header-nav header-nav--right" aria-label="Pravá navigace">
+          <a href="#recenze">Recenze</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <button
+          type="button"
+          class="mobile-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Otevřít menu"
+        >
+          Menu
+        </button>
+      </div>
+    </header>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobilní navigace" hidden>
+      <a href="#uvod">Úvod</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#o-nas">O nás</a>
+      <a href="#recenze">Recenze</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <main id="top">
+      <!-- 2. Full-width Hero Slideshow -->
+      <section class="hero" aria-label="Úvodní prezentace">
+        <div class="hero__slides" aria-hidden="true">
+          <div class="hero__slide is-active photo-box" data-label="Úvodní snímek 1">
+            <img
+              src="img/1.jpg"
+              alt=""
+              onerror="this.parentElement.classList.add('is-empty')"
+            />
+          </div>
+          <div class="hero__slide photo-box" data-label="Úvodní snímek 2">
+            <img
+              src="img/2.jpg"
+              alt=""
+              onerror="this.parentElement.classList.add('is-empty')"
+            />
+          </div>
+          <div class="hero__slide photo-box" data-label="Úvodní snímek 3">
+            <img
+              src="img/3.jpg"
+              alt=""
+              onerror="this.parentElement.classList.add('is-empty')"
+            />
+          </div>
+        </div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow">Svatební &amp; portrétní fotografie • Praha a celá ČR</p>
+          <h1 class="hero__title">Studio Ukázka</h1>
+          <p class="hero__subtitle">
+            Nadčasové a upřímné snímky pro okamžiky, ke kterým se budete vracet celý život.
+          </p>
+        </div>
+
+        <a href="#kontakt" class="booking-card">
+          <div class="booking-card__thumb photo-box" data-label="2027">
+            <img
+              src="img/4.jpg"
+              alt="Náhled sezóny 2027"
+              onerror="this.parentElement.classList.add('is-empty')"
+            />
+          </div>
+          <div>
+            <p class="booking-card__eyebrow">Termíny 2027</p>
+            <p class="booking-card__title">Otevřené rezervace na novou sezónu →</p>
+          </div>
+        </a>
+      </section>
+
+      <!-- 3. Intro Text with Two Photos -->
+      <section class="intro" id="uvod">
+        <div class="container">
+          <div class="intro__top">
+            <div class="reveal">
+              <h2 class="intro__headline">
+                Fotografie, které vás vrátí přímo do toho okamžiku.
+              </h2>
+              <p class="intro__caption">Přirozené světlo, tichá přítomnost a cit pro detail</p>
+            </div>
+
+            <div class="intro__photo-tall photo-box reveal" data-label="Foto 5">
+              <img
+                src="img/5.jpg"
+                alt="Nevěsta u okna v ranním světle"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-empty')"
+              />
+            </div>
+          </div>
+
+          <div class="intro__bottom">
+            <div class="intro__photo-wide photo-box reveal" data-label="Foto 6">
+              <img
+                src="img/6.jpg"
+                alt="Novomanželé procházející špalírem hostů"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-empty')"
+              />
+            </div>
+
+            <div class="reveal">
+              <p class="intro__copy">
+                Každý příběh má své vlastní tempo a atmosféru. Během focení vás necháváme být
+                sami sebou — bez nucených úsměvů a zbytečného spěchu, aby na fotografiích zůstala
+                skutečná blízkost a radost.
+              </p>
+              <a href="#o-nas" class="btn-blush">Poznejte náš přístup →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Galleries (Couples, Weddings, Elopements) -->
+      <section class="galleries" id="galerie">
+        <div class="container">
+          <div class="galleries__header reveal">
+            <h2 class="galleries__title">
+              Milostné příběhy v každé podobě a ročním období
+            </h2>
+            <a href="#kontakt" class="btn-blush">Poptat galerii</a>
+          </div>
+
+          <div class="galleries__grid">
+            <article class="gallery-card reveal">
+              <div class="gallery-card__arch photo-box" data-label="Páry">
+                <img
+                  src="img/7.jpg"
+                  alt="Párové focení v podvečerním světle"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <h3 class="gallery-card__label">Páry</h3>
+            </article>
+
+            <article class="gallery-card gallery-card--stagger reveal">
+              <div class="gallery-card__arch photo-box" data-label="Svatby">
+                <img
+                  src="img/8.jpg"
+                  alt="Celodenní svatební reportáž"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <h3 class="gallery-card__label">Svatby</h3>
+            </article>
+
+            <article class="gallery-card reveal">
+              <div class="gallery-card__arch photo-box" data-label="Komorní svatby">
+                <img
+                  src="img/9.jpg"
+                  alt="Komorní obřad v přírodě"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <h3 class="gallery-card__label">Komorní svatby</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. About -->
+      <section class="about" id="o-nas">
+        <div class="container">
+          <div class="about__grid">
+            <div class="about__media reveal">
+              <div class="about__photo-main photo-box" data-label="Portrét studia">
+                <img
+                  src="img/10.jpg"
+                  alt="Fotografové ze Studio Ukázka"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="about__photo-inset photo-box" data-label="V akci">
+                <img
+                  src="img/11.jpg"
+                  alt="Práce s fotoaparátem v terénu"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+            </div>
+
+            <div class="reveal">
+              <p class="eyebrow">Kdo stojí za objektivem</p>
+              <h2 class="about__title">Ahoj, jsme Studio Ukázka</h2>
+              <p class="about__text">
+                Věříme, že ty nejhezčí fotografie vznikají ve chvílích, kdy zapomenete, že je
+                v místnosti fotoaparát. Již deset let dokumentujeme svatby a párové příběhy po
+                celé České republice i v zahraničí.
+              </p>
+              <p class="about__text">
+                Naší inspirací je měkké denní světlo, nadčasové barvy a opravdové vztahy mezi
+                lidmi. Od první schůzky až po předání hotové galerie jsme vám oporou na každém
+                kroku.
+              </p>
+              <a href="#kontakt" class="btn-blush">Napište nám →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Reviews -->
+      <section class="reviews" id="recenze" aria-label="Ohlasy klientů">
+        <div class="container">
+          <div class="reviews__grid">
+            <div class="reveal">
+              <span class="reviews__mark" aria-hidden="true">“</span>
+              <blockquote class="reviews__quote" id="review-quote">
+                Studio Ukázka dokázalo zachytit atmosféru našeho dne tak věrně, že pokaždé, když
+                galerii otevřeme, cítíme znovu každé objetí i dojetí.
+              </blockquote>
+              <p class="reviews__author" id="review-author">
+                — Klára a Tomáš Dvořákovi, Svatba v Mikulově
+              </p>
+
+              <div class="reviews__controls">
+                <button
+                  type="button"
+                  class="reviews__btn"
+                  id="review-prev"
+                  aria-label="Předchozí recenze"
+                >
+                  ←
+                </button>
+                <button
+                  type="button"
+                  class="reviews__btn"
+                  id="review-next"
+                  aria-label="Další recenze"
+                >
+                  →
+                </button>
+              </div>
+            </div>
+
+            <div class="reviews__photo photo-box reveal" data-label="Recenze foto">
+              <img
+                src="img/12.jpg"
+                alt="Novomanželé po obřadu"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-empty')"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact Call to Action -->
+      <section class="contact-cta" id="kontakt">
+        <div class="contact-cta__bg photo-box" data-label="" aria-hidden="true">
+          <img
+            src="img/13.jpg"
+            alt=""
+            loading="lazy"
+            onerror="this.parentElement.classList.add('is-empty')"
+          />
+        </div>
+
+        <div class="contact-cta__card reveal">
+          <div class="contact-cta__photo photo-box" data-label="Kontakt foto">
+            <img
+              src="img/14.jpg"
+              alt="Detail svatební kytice a prstenů"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('is-empty')"
+            />
+          </div>
+
+          <div class="contact-cta__body">
+            <p class="eyebrow">Rezervace termínů</p>
+            <h2 class="contact-cta__title">Váš příběh začíná tady</h2>
+            <p class="contact-cta__text">
+              Plánujete svatbu nebo párové focení v sezóně 2027? Pošlete nám krátkou zprávu s
+              termínem a místem, rádi se s vámi spojíme.
+            </p>
+            <a href="mailto:ahoj@studioukazka.cz" class="btn-blush">ahoj@studioukazka.cz →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Moving Photo Strip (Seamless Infinite Loop) -->
+      <div class="photo-strip" aria-label="Ukázkový pás fotografií">
+        <div class="photo-strip__track">
+          <ul class="photo-strip__group">
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 1">
+                <img src="img/15.jpg" alt="Ukázka 1" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 2">
+                <img src="img/16.jpg" alt="Ukázka 2" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 3">
+                <img src="img/17.jpg" alt="Ukázka 3" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 4">
+                <img src="img/18.jpg" alt="Ukázka 4" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 5">
+                <img src="img/19.jpg" alt="Ukázka 5" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 6">
+                <img src="img/20.jpg" alt="Ukázka 6" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 1">
+                <img src="img/15.jpg" alt="Ukázka 1" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 2">
+                <img src="img/16.jpg" alt="Ukázka 2" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 3">
+                <img src="img/17.jpg" alt="Ukázka 3" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 4">
+                <img src="img/18.jpg" alt="Ukázka 4" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 5">
+                <img src="img/19.jpg" alt="Ukázka 5" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 6">
+                <img src="img/20.jpg" alt="Ukázka 6" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+          </ul>
+          <ul class="photo-strip__group" aria-hidden="true">
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 1">
+                <img src="img/15.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 2">
+                <img src="img/16.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 3">
+                <img src="img/17.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 4">
+                <img src="img/18.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 5">
+                <img src="img/19.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 6">
+                <img src="img/20.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 1">
+                <img src="img/15.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 2">
+                <img src="img/16.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 3">
+                <img src="img/17.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 4">
+                <img src="img/18.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 5">
+                <img src="img/19.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+            <li>
+              <div class="photo-strip__item photo-box" data-label="Snímek 6">
+                <img src="img/20.jpg" alt="" loading="lazy" onerror="this.parentElement.classList.add('is-empty')" />
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p class="site-footer__brand">Studio Ukázka</p>
+        <nav class="site-footer__nav" aria-label="Navigace v patičce">
+          <a href="#uvod">Úvod</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#o-nas">O nás</a>
+          <a href="#recenze">Recenze</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+        <p class="site-footer__copy">© 2027 Studio Ukázka. Všechna práva vyhrazena.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Mobile menu
+        var toggle = document.querySelector('.mobile-toggle');
+        var drawer = document.getElementById('mobile-drawer');
+
+        function setDrawerOpen(open) {
+          if (!toggle || !drawer) return;
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          drawer.hidden = !open;
+        }
+
+        if (toggle && drawer) {
+          toggle.addEventListener('click', function () {
+            setDrawerOpen(toggle.getAttribute('aria-expanded') !== 'true');
+          });
+
+          drawer.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              setDrawerOpen(false);
+            });
+          });
+
+          document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+              setDrawerOpen(false);
+              toggle.focus();
+            }
+          });
+        }
+
+        // Hero slideshow
+        var slides = document.querySelectorAll('.hero__slide');
+        if (slides.length > 1 && !reducedMotion) {
+          var currentSlide = 0;
+          window.setInterval(function () {
+            slides[currentSlide].classList.remove('is-active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('is-active');
+          }, 5000);
+        }
+
+        // Reviews switcher
+        var reviews = [
+          {
+            quote:
+              '„Studio Ukázka dokázalo zachytit atmosféru našeho dne tak věrně, že pokaždé, když galerii otevřeme, cítíme znovu každé objetí i dojetí.“',
+            author: '— Klára a Tomáš Dvořákovi, Svatba v Mikulově',
+          },
+          {
+            quote:
+              '„Od první chvíle jsme se cítili naprosto přirozeně. Výsledné fotografie jsou jemné, světlé a přesně takové, jaké jsme si vysnili.“',
+            author: '— Tereza a Lukáš Svobodovi, Komorní svatba v Krkonoších',
+          },
+          {
+            quote:
+              '„Nenápadná přítomnost a obrovský cit pro detail. Fotky z našeho párového focení zdobí celý náš byt.“',
+            author: '— Anna a Jakub Královi, Podzimní focení v Praze',
+          },
+        ];
+
+        var quoteEl = document.getElementById('review-quote');
+        var authorEl = document.getElementById('review-author');
+        var prevBtn = document.getElementById('review-prev');
+        var nextBtn = document.getElementById('review-next');
+        var reviewIndex = 0;
+
+        function showReview(idx) {
+          reviewIndex = (idx + reviews.length) % reviews.length;
+          if (quoteEl) quoteEl.textContent = reviews[reviewIndex].quote;
+          if (authorEl) authorEl.textContent = reviews[reviewIndex].author;
+        }
+
+        if (prevBtn && nextBtn) {
+          prevBtn.addEventListener('click', function () {
+            showReview(reviewIndex - 1);
+          });
+          nextBtn.addEventListener('click', function () {
+            showReview(reviewIndex + 1);
+          });
+        }
+
+        // Subtle reveal on scroll
+        var revealEls = document.querySelectorAll('.reveal');
+        if (reducedMotion || !('IntersectionObserver' in window)) {
+          revealEls.forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+        } else {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 }
+          );
+          revealEls.forEach(function (el) {
+            observer.observe(el);
+          });
+        }
+      })();
+    </script>
+    <script src="../../back-button.js"></script>
+  </body>
+</html>

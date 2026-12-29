@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Studio Ukázka — Fotografie s příběhem</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. Header -->
+    <header class="site-header">
+      <div class="header-box header-main">
+        <a href="#top" class="brand">studio ukázka<span class="brand__dot">.</span></a>
+
+        <div class="header-main__right">
+          <span class="header-booking-note">TERMÍNY 2027</span>
+          <a href="#kontakt" class="header-cta">REZERVOVAT ↗</a>
+        </div>
+      </div>
+
+      <div class="header-menu-wrap">
+        <button
+          type="button"
+          class="header-box menu-toggle"
+          aria-expanded="false"
+          aria-controls="header-dropdown"
+          aria-label="Otevřít navigaci"
+        >
+          <span class="menu-toggle__line" aria-hidden="true"></span>
+          <span class="menu-toggle__line" aria-hidden="true"></span>
+        </button>
+
+        <nav
+          id="header-dropdown"
+          class="header-dropdown"
+          aria-label="Navigace stránky"
+          hidden
+        >
+          <a href="#prace">Práce</a>
+          <a href="#sluzby">Služby</a>
+          <a href="#o-nas">O nás</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 2. Hero -->
+      <section class="hero">
+        <div class="hero__container">
+          <div class="hero__grid">
+            <div class="hero-card hero-card--left">
+              <span class="hero-tag">
+                <span class="hero-tag__dot" aria-hidden="true"></span>
+                Otevřené termíny 2027
+              </span>
+
+              <div>
+                <h1 class="hero__title">
+                  ZACHYTÍME<br />
+                  <span class="hero__script">skutečné</span><br />
+                  OKAMŽIKY
+                </h1>
+                <p class="hero__lead">
+                  Přirozená fotografie pro lidi, značky a události, které mají vlastní
+                  charakter. Bez strojených póz, s citem pro světlo a detail.
+                </p>
+                <div class="hero__actions">
+                  <a href="#kontakt" class="btn btn--dark">Rezervovat termín →</a>
+                  <a href="#prace" class="btn btn--outline">Ukázky práce</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card hero-card--right" aria-label="Ukázková fotokoláž">
+              <div class="hero-collage">
+                <span class="collage-note">ahoj z ateliéru!</span>
+
+                <div class="collage-frame collage-frame--1 photo-box" data-label="Foto 1">
+                  <img
+                    src="img/1.jpg"
+                    alt="Ukázkový snímek ze svatebního focení"
+                    onerror="this.parentElement.classList.add('is-empty')"
+                  />
+                </div>
+
+                <div class="collage-frame collage-frame--2 photo-box" data-label="Foto 2">
+                  <img
+                    src="img/2.jpg"
+                    alt="Hlavní portrétní snímek z ateliéru"
+                    onerror="this.parentElement.classList.add('is-empty')"
+                  />
+                </div>
+
+                <div class="collage-frame collage-frame--3 photo-box" data-label="Foto 3">
+                  <img
+                    src="img/3.jpg"
+                    alt="Reportážní snímek z cest"
+                    onerror="this.parentElement.classList.add('is-empty')"
+                  />
+                </div>
+
+                <span class="collage-sticker collage-sticker--sun" aria-hidden="true">☀</span>
+                <span class="collage-sticker collage-sticker--heart" aria-hidden="true">♥</span>
+              </div>
+            </div>
+
+            <div class="badge">
+              <svg class="badge__ring" viewBox="0 0 200 200" aria-hidden="true">
+                <path
+                  id="badge-circle"
+                  fill="none"
+                  d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"
+                />
+                <text>
+                  <textPath href="#badge-circle" textLength="462" lengthAdjust="spacing">
+                    VOLNÉ TERMÍNY ● 2027 ●&#160;
+                  </textPath>
+                </text>
+              </svg>
+              <span class="badge__center" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                  <circle cx="12" cy="13" r="4" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Stats Row -->
+      <section class="stats reveal" aria-label="Statistiky studia">
+        <div class="container">
+          <div class="stats__grid">
+            <div class="stat">
+              <p class="stat__value">12</p>
+              <p class="stat__label">let za objektivem</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value stat__value--accent">480+</p>
+              <p class="stat__label">dokončených projektů</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value">36</p>
+              <p class="stat__label">měst v Evropě</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value">4,9 ★</p>
+              <p class="stat__label">hodnocení klientů</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Scrolling Category Strip -->
+      <div class="marquee" aria-label="Kategorie focení">
+        <div class="marquee__track">
+          <ul class="marquee__group">
+            <li>Portréty <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Svatby <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Editorial <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Gastronomie <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Cestování <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Portréty <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Svatby <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Editorial <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Gastronomie <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Cestování <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Portréty <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Svatby <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Editorial <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Gastronomie <span class="marquee__sep" aria-hidden="true">✸</span></li>
+            <li>Cestování <span class="marquee__sep" aria-hidden="true">✸</span></li>
+          </ul>
+          <ul class="marquee__group" aria-hidden="true">
+            <li>Portréty <span class="marquee__sep">✸</span></li>
+            <li>Svatby <span class="marquee__sep">✸</span></li>
+            <li>Editorial <span class="marquee__sep">✸</span></li>
+            <li>Gastronomie <span class="marquee__sep">✸</span></li>
+            <li>Cestování <span class="marquee__sep">✸</span></li>
+            <li>Portréty <span class="marquee__sep">✸</span></li>
+            <li>Svatby <span class="marquee__sep">✸</span></li>
+            <li>Editorial <span class="marquee__sep">✸</span></li>
+            <li>Gastronomie <span class="marquee__sep">✸</span></li>
+            <li>Cestování <span class="marquee__sep">✸</span></li>
+            <li>Portréty <span class="marquee__sep">✸</span></li>
+            <li>Svatby <span class="marquee__sep">✸</span></li>
+            <li>Editorial <span class="marquee__sep">✸</span></li>
+            <li>Gastronomie <span class="marquee__sep">✸</span></li>
+            <li>Cestování <span class="marquee__sep">✸</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 5. Selected Work Grid -->
+      <section class="work" id="prace">
+        <div class="work__container">
+          <h2 class="section-heading reveal">
+            Vybrané<br />
+            práce <span class="section-script">pár oblíbených</span>
+          </h2>
+
+          <div class="work__filters" role="group" aria-label="Filtrovat práce podle kategorie">
+            <button type="button" class="filter-pill is-active" data-filter="vse">Vše</button>
+            <button type="button" class="filter-pill" data-filter="portrety">Portréty</button>
+            <button type="button" class="filter-pill" data-filter="svatby">Svatby</button>
+            <button type="button" class="filter-pill" data-filter="editorial">Editorial</button>
+            <button type="button" class="filter-pill" data-filter="gastronomie">Gastronomie</button>
+          </div>
+
+          <div class="work__grid">
+            <article class="work-item reveal" data-category="svatby">
+              <div class="work-item__media photo-box" data-label="Projekt 01">
+                <img
+                  src="img/4.jpg"
+                  alt="Letní svatba na statku"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Letní svatba na statku</h3>
+                <span class="work-item__tag">Svatby</span>
+              </div>
+            </article>
+
+            <article class="work-item reveal" data-category="portrety">
+              <div class="work-item__media photo-box" data-label="Projekt 02">
+                <img
+                  src="img/5.jpg"
+                  alt="Portrétní série v denním světle"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Denní světlo &amp; klid</h3>
+                <span class="work-item__tag">Portréty</span>
+              </div>
+            </article>
+
+            <article class="work-item reveal" data-category="editorial">
+              <div class="work-item__media photo-box" data-label="Projekt 03">
+                <img
+                  src="img/6.jpg"
+                  alt="Večerní architektura a interiér"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Ticho po zavíračce</h3>
+                <span class="work-item__tag">Editorial</span>
+              </div>
+            </article>
+
+            <article class="work-item reveal" data-category="gastronomie">
+              <div class="work-item__media photo-box" data-label="Projekt 04">
+                <img
+                  src="img/7.jpg"
+                  alt="Sezónní degustační menu"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Podzimní menu bistra</h3>
+                <span class="work-item__tag">Gastronomie</span>
+              </div>
+            </article>
+
+            <article class="work-item reveal" data-category="editorial">
+              <div class="work-item__media photo-box" data-label="Projekt 05">
+                <img
+                  src="img/8.jpg"
+                  alt="Zápisky z pobřeží při západu slunce"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Pozdní odpoledne u moře</h3>
+                <span class="work-item__tag">Editorial</span>
+              </div>
+            </article>
+
+            <article class="work-item reveal" data-category="portrety">
+              <div class="work-item__media photo-box" data-label="Projekt 06">
+                <img
+                  src="img/9.jpg"
+                  alt="Portrét zakladatele řemeslné dílny"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Lidé z dílny</h3>
+                <span class="work-item__tag">Portréty</span>
+              </div>
+            </article>
+
+            <article class="work-item reveal" data-category="portrety">
+              <div class="work-item__media photo-box" data-label="Projekt 07">
+                <img
+                  src="img/10.jpg"
+                  alt="Přirozený ateliérový portrét"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Tichý portrét</h3>
+                <span class="work-item__tag">Portréty</span>
+              </div>
+            </article>
+
+            <article class="work-item reveal" data-category="gastronomie">
+              <div class="work-item__media photo-box" data-label="Projekt 08">
+                <img
+                  src="img/11.jpg"
+                  alt="Nedělní sladký stůl a káva"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="work-item__meta">
+                <h3 class="work-item__title">Nedělní cukrárna</h3>
+                <span class="work-item__tag">Gastronomie</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="work__footer">
+            <a href="#kontakt" class="btn btn--outline">Poptat kompletní portfolio →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. 3 Coloured Service Cards -->
+      <section class="services" id="sluzby">
+        <div class="container">
+          <div class="services__header reveal">
+            <h2 class="section-heading">
+              Jak můžeme<br />
+              spolupracovat <span class="section-script">vyberte si balíček</span>
+            </h2>
+            <p class="services__intro">
+              Každé focení přizpůsobujeme místu, světlu a tempu, které vám sedí. Níže najdete
+              základní orientační balíčky.
+            </p>
+          </div>
+
+          <div class="services__grid">
+            <article class="service-card service-card--orange reveal">
+              <div class="service-card__top">
+                <span class="service-card__price">od 6 500 Kč</span>
+                <span class="service-card__icon" aria-hidden="true">◎</span>
+              </div>
+              <h3 class="service-card__title">Portréty</h3>
+              <p class="service-card__desc">
+                Přirozené portréty jednotlivců, párů i menších týmů v ateliéru nebo venku.
+              </p>
+              <ul class="service-card__list">
+                <li>2 hodiny focení bez spěchu</li>
+                <li>35 pečlivě upravených fotografií</li>
+                <li>Soukromá online galerie do týdne</li>
+              </ul>
+              <a href="#kontakt" class="btn btn--cream">Rezervovat portrét →</a>
+            </article>
+
+            <article class="service-card service-card--green reveal">
+              <div class="service-card__top">
+                <span class="service-card__price">od 24 000 Kč</span>
+                <span class="service-card__icon" aria-hidden="true">♡</span>
+              </div>
+              <h3 class="service-card__title">Svatby</h3>
+              <p class="service-card__desc">
+                Celodenní reportážní zachycení vašeho dne bez narušování přirozené atmosféry.
+              </p>
+              <ul class="service-card__list">
+                <li>Až 10 hodin dokumentárního focení</li>
+                <li>Předsvatební schůzka a plánování</li>
+                <li>Výběr prvních snímků do 48 hodin</li>
+              </ul>
+              <a href="#kontakt" class="btn btn--cream">Rezervovat svatbu →</a>
+            </article>
+
+            <article class="service-card service-card--red reveal">
+              <div class="service-card__top">
+                <span class="service-card__price">od 14 000 Kč / den</span>
+                <span class="service-card__icon" aria-hidden="true">✦</span>
+              </div>
+              <h3 class="service-card__title">Editorial &amp; značka</h3>
+              <p class="service-card__desc">
+                Vizuální příběhy pro gastronomii, řemeslné značky, magazíny a lokální projekty.
+              </p>
+              <ul class="service-card__list">
+                <li>Kreativní příprava a moodboard</li>
+                <li>Půldenní nebo celodenní produkce</li>
+                <li>Kompletní licence pro web a tisk</li>
+              </ul>
+              <a href="#kontakt" class="btn btn--cream">Poptat spolupráci →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. About -->
+      <section class="about" id="o-nas">
+        <div class="container">
+          <div class="about__grid">
+            <div class="about__media-wrap reveal">
+              <div class="about__photo photo-box" data-label="Portrét studia">
+                <img
+                  src="img/12.jpg"
+                  alt="Tým Studio Ukázka s fotoaparátem"
+                  loading="lazy"
+                  onerror="this.parentElement.classList.add('is-empty')"
+                />
+              </div>
+              <div class="about__badge" aria-hidden="true">
+                <span>Přirozené světlo • Film &amp; digitál</span>
+              </div>
+            </div>
+
+            <div class="reveal">
+              <p class="about__eyebrow">ahoj!</p>
+              <h2 class="about__title">
+                Jsme Studio Ukázka — fotíme lidi takové, jací doopravdy jsou.
+              </h2>
+              <p class="about__text">
+                Posledních dvanáct let hledáme v obyčejných chvílích věci, které stojí za
+                zapamatování. Nesnažíme se scénu uměle přetvářet — raději pozorujeme, čekáme na
+                správné světlo a necháváme vyniknout skutečné emoce.
+              </p>
+              <p class="about__text">
+                Ať jde o komorní svatbu na venkově, portrét pro novou knihu nebo kampaň lokální
+                pekárny, naším cílem je jediné: abyste se na výsledných snímcích poznali.
+              </p>
+              <p class="about__signature">Studio Ukázka</p>
+
+              <div class="about__press">
+                <span class="about__press-label">Publikováno v</span>
+                <span>Magazín Místo</span>
+                <span>•</span>
+                <span>Časopis Světlo</span>
+                <span>•</span>
+                <span>Ročenka Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. One Review -->
+      <section class="review" aria-label="Reference klienta">
+        <div class="review__card reveal">
+          <div class="review__stars" aria-label="Hodnocení 5 z 5 hvězdiček">★ ★ ★ ★ ★</div>
+          <blockquote class="review__quote">
+            „Studio Ukázka dokázalo splynout s naší svatbou tak nenápadně, že jsme o foťáku
+            téměř nevěděli — a přesto zachytilo každý smích, pohled i dojetí u stolu.“
+          </blockquote>
+          <div class="review__author">
+            <div class="review__avatar photo-box" data-label="KP">
+              <img
+                src="img/13.jpg"
+                alt="Klára a Petr Novákovi"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('is-empty')"
+              />
+            </div>
+            <div>
+              <p class="review__name">Klára a Petr Novákovi</p>
+              <p class="review__context">Svatba na Jižní Moravě</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Contact CTA -->
+      <section class="contact" id="kontakt">
+        <div class="container">
+          <div class="contact__grid">
+            <div class="reveal">
+              <h2 class="contact__title">
+                Vytvořme<br />
+                něco<br />
+                skutečného.
+              </h2>
+              <span class="contact__note">váš příběh začíná tady →</span>
+            </div>
+
+            <div class="reveal">
+              <p class="contact__label">Napište nám přímo</p>
+              <a href="mailto:ahoj@studioukazka.cz" class="contact__email">
+                ahoj@studioukazka.cz
+              </a>
+              <p class="contact__sub">
+                Odpovídáme obvykle do dvou pracovních dnů. Napište nám termín, místo a krátkou
+                představu o vašem projektu.
+              </p>
+              <div class="contact__actions">
+                <a href="mailto:ahoj@studioukazka.cz" class="btn btn--cream">Napsat e-mail →</a>
+                <a href="#prace" class="btn btn--outline-light">Zpět na ukázky</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a href="#top" class="brand">studio ukázka<span class="brand__dot">.</span></a>
+
+        <nav class="site-footer__nav" aria-label="Navigace v patičce">
+          <a href="#prace">Práce</a>
+          <a href="#sluzby">Služby</a>
+          <a href="#o-nas">O nás</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <p class="site-footer__copy">© 2027 Studio Ukázka. Všechna práva vyhrazena.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var menuBtn = document.querySelector('.menu-toggle');
+        var dropdown = document.getElementById('header-dropdown');
+
+        function setMenuOpen(open) {
+          if (!menuBtn || !dropdown) return;
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          dropdown.hidden = !open;
+        }
+
+        if (menuBtn && dropdown) {
+          menuBtn.addEventListener('click', function () {
+            var isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+            setMenuOpen(!isOpen);
+          });
+
+          dropdown.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              setMenuOpen(false);
+            });
+          });
+
+          document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+              setMenuOpen(false);
+              menuBtn.focus();
+            }
+          });
+
+          document.addEventListener('click', function (e) {
+            if (
+              menuBtn.getAttribute('aria-expanded') === 'true' &&
+              !menuBtn.contains(e.target) &&
+              !dropdown.contains(e.target)
+            ) {
+              setMenuOpen(false);
+            }
+          });
+        }
+
+        var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var revealEls = document.querySelectorAll('.reveal');
+
+        if (reducedMotion || !('IntersectionObserver' in window)) {
+          revealEls.forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+        } else {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 }
+          );
+
+          revealEls.forEach(function (el) {
+            observer.observe(el);
+          });
+        }
+
+        var filterButtons = document.querySelectorAll('.filter-pill');
+        var workItems = document.querySelectorAll('.work-item');
+
+        filterButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var filter = btn.getAttribute('data-filter');
+
+            filterButtons.forEach(function (b) {
+              b.classList.toggle('is-active', b === btn);
+            });
+
+            workItems.forEach(function (item) {
+              var category = item.getAttribute('data-category');
+              var show = filter === 'vse' || category === filter;
+              item.classList.toggle('is-hidden', !show);
+            });
+          });
+        });
+      })();
+    </script>
+    <script src="../../back-button.js"></script>
+  </body>
+</html>
